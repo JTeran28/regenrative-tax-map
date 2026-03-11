@@ -1,0 +1,31 @@
+/* App-level styles - kept minimal, most styling is inline */
+
+/* Hide scrollbar but keep scroll functionality (like Spektr) */
+::-webkit-scrollbar {
+  width: 0;
+  display: none;
+}
+
+/* Firefox: hide scrollbar */
+* {
+  scrollbar-width: none;
+}
+
+/* Force map SVG to fill container (like Spektr) */
+.rsm-svg {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+  position: relative;
+}
+
+/* Enable touch-action for pinch zoom on map */
+.rsm-svg {
+  touch-action: pan-x pan-y pinch-zoom;
+}
+
+/* Font smoothing */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
